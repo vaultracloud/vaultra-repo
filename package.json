@@ -1,0 +1,19 @@
+{
+  "name": "vaultra-protocol",
+  "version": "1.0.0",
+  "description": "ERC-8183 Cryptographic Ownership Standard — Vaultra Protocol",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network base",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network base-sepolia",
+    "verify": "hardhat verify --network base"
+  },
+  "keywords": ["erc-8183", "vaultra", "web3", "solidity", "base", "ownership"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  }
+}
